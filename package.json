@@ -1,10 +1,10 @@
 {
-  "name": "starter-monkey",
+  "name": "tm-video-downloaders",
   "type": "module",
   "version": "0.1.1",
   "private": true,
-  "packageManager": "pnpm@10.15.0",
-  "description": "Starter template for userscript engine like Tampermonkey and Violentmonkey, Greasemonkey, ScriptCat, powered by vite-plugin-monkey.",
+  "packageManager": "pnpm@10.29.2",
+  "description": "Multiple TamperMonkey Video Downloader Scripts",
   "imports": {
     "#tailwind-config.css": "./src/components/inline-tailwindcss/tailwind-config.css",
     "#tailwind-iconify.ts": "./scripts/tailwind-plugins/iconify/index.ts"
